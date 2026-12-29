@@ -2,6 +2,11 @@
 
 [Published Maven versions](https://sdkads.online/maven/online/sdkads/android/maven-metadata.xml)
 
+## 0.10.1
+
+- Updated loading, visibility and close events for full-screen playable ads.
+- Added native video playback for MP4 and WebM files from the same game archive after a user tap.
+
 ## 0.7.0
 
 - Placement rules by country, app version and audience share in offline configuration.

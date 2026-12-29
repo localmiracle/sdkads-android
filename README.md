@@ -2,7 +2,7 @@
 
 Run your own banner, interstitial and rewarded campaigns in Android apps. Set up placements in the [SDK Ads dashboard](https://sdkads.online/login), then adjust ad delivery and frequency without shipping an app update.
 
-**0.7.0** · Android 8.0+ (API 26) · Kotlin · [Release notes](CHANGELOG.md) · [Инструкция на русском](https://sdkads.online/android)
+**0.10.1** · Android 8.0+ (API 26) · Kotlin · [Release notes](CHANGELOG.md) · [Инструкция на русском](https://sdkads.online/android)
 
 ## Android Studio
 
@@ -24,7 +24,7 @@ Add the SDK to the app module.
 
 ```kotlin
 dependencies {
-    implementation("online.sdkads:android:0.7.0")
+    implementation("online.sdkads:android:0.10.1")
 }
 ```
 
