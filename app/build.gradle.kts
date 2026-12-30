@@ -21,5 +21,5 @@ android {
 }
 
 dependencies {
-    implementation("online.sdkads:android:0.10.1")
+    implementation("online.sdkads:android:0.11.1")
 }

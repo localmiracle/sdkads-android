@@ -2,6 +2,16 @@
 
 [Published Maven versions](https://sdkads.online/maven/online/sdkads/android/maven-metadata.xml)
 
+## 0.11.1
+
+- Fixed a crash when the app goes into the background while a game video is open.
+
+## 0.11.0
+
+- Show playable ads without a reward using the existing interstitial API.
+- Display a countdown before the close button appears.
+- Start the game and its timer when the ad becomes visible.
+
 ## 0.10.1
 
 - Updated loading, visibility and close events for full-screen playable ads.

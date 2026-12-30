@@ -2,7 +2,7 @@
 
 Run your own banner, interstitial and rewarded campaigns in Android apps. Set up placements in the [SDK Ads dashboard](https://sdkads.online/login), then adjust ad delivery and frequency without shipping an app update.
 
-**0.10.1** · Android 8.0+ (API 26) · Kotlin · [Release notes](CHANGELOG.md) · [Инструкция на русском](https://sdkads.online/android)
+**0.11.1** · Android 8.0+ (API 26) · Kotlin · [Release notes](CHANGELOG.md) · [Инструкция на русском](https://sdkads.online/android)
 
 ## Android Studio
 
@@ -24,7 +24,7 @@ Add the SDK to the app module.
 
 ```kotlin
 dependencies {
-    implementation("online.sdkads:android:0.10.1")
+    implementation("online.sdkads:android:0.11.1")
 }
 ```
 
@@ -42,6 +42,12 @@ This repository contains a sample app. The library, sources and checksums are di
 ```
 
 The sample starts without a config and displays instructions. With a config, the initialization provider starts the SDK. [MainActivity](app/src/main/java/online/sdkads/sample/MainActivity.kt) attaches a banner, handles fullscreen results and opens diagnostics.
+
+## Playable interstitials
+
+To offer a game without a reward, choose **Interstitial** and **Game** in the campaign. Set how many seconds the player waits before the close button appears. Call `SDKAds.showInterstitial` as in the sample. The game starts when the ad becomes visible. Completing the task counts in Statistics and grants no reward.
+
+Use a separate rewarded campaign to offer a reward. See the [interactive ad guide](https://sdkads.online/en/docs#games).
 
 ## Check delivery
 
